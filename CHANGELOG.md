@@ -1,3 +1,11 @@
+### v1.3.3
+**Date:** 2026/11/23
+
+**Notes:**
+
+* Store template configurations in compact JSON files instead of UserDefaults.
+* Migrate existing template caches and remove the legacy entries after the file write succeeds.
+
 ### v1.3.2
 **Date:** 2026/08/04
 
